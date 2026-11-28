@@ -91,5 +91,9 @@
   "notePlaceholder": {
     "en": "Anything about the service? Please don't share case details.",
     "hinglish": "Service ke baare mein kuch? Case ki details share na karein."
-  }
+  },
+  "languages": [
+    "en",
+    "hinglish"
+  ]
 }

@@ -5,6 +5,7 @@ QR / NFC review page for **Lexauraa Law Firm, Adv. Vijay Badrinath Kadam, Jalna*
 - Google review link: Place ID `ChIJLcAUzi1X2jsRDponPGalMz0` (from the firm's Google Maps share link).
 - Phone / WhatsApp +91 80108 89305, email, Instagram, website, office address and hours are taken from lexauraa.in.
 - Reviews are about the service only. The page asks clients not to share case details, and the optional AI draft is told never to include them.
+- Languages: English and Hinglish (`"languages": ["en", "hinglish"]` in the business file; one language hides the switch).
 - Standee: `/qr.html` (add `?nfc=1&size=4x4` or `size=4x6` for vendor sizes).
 
 ## Project layout
