@@ -357,7 +357,7 @@
       translate();
       if (!$("draftPanel").classList.contains("hidden") && !S.dirty) generate();
     });
-    $("write").addEventListener("click", function () { S.variant = Math.floor(Math.random() * 1000); generate(true); }); // random start: two customers with the same taps get different wording
+    $("write").addEventListener("click", function () { S.variant = Math.floor(Math.random() * 100000); generate(true); }); // random start: two customers with the same taps get different wording
     $("again").addEventListener("click", function () { S.variant++; generate(); });
     $("draft").addEventListener("input", function () { S.dirty = true; countWords(); resetPost(); });
     $("post").addEventListener("click", post);

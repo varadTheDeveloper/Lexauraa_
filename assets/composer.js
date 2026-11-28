@@ -107,16 +107,19 @@
     var L = T[o.lang] || T.en;
     var r = Math.max(1, Math.min(5, Math.round(o.rating || 5)));
     var v = o.variant || 0;
-    var good = rotate(o.good || [], v);
-    var bad = rotate(o.bad || [], v);
+    // Pick each sentence part independently from the variant number, so the
+    // choices multiply (opening × highlights × ending × order) instead of moving together.
+    var vOpen = v, vCat = Math.floor(v / 7), vGood = Math.floor(v / 13), vBad = Math.floor(v / 29), vClose = Math.floor(v / 53), vOrder = Math.floor(v / 211);
+    var good = rotate(o.good || [], vOrder);
+    var bad = rotate(o.bad || [], vOrder);
     var parts = [];
 
-    parts.push(fill(pick(L.open[r], v), { name: o.name }));
-    if (o.category) parts.push(fill(pick(L.cat, v + 1), { cat: soft(o.category) }));
+    parts.push(fill(pick(L.open[r], vOpen), { name: o.name }));
+    if (o.category) parts.push(fill(pick(L.cat, vCat), { cat: soft(o.category) }));
 
     var goodSet = r <= 2 ? L.goodLow : good.length === 1 ? L.goodOne : L.good;
-    var goodLine = good.length ? fill(pick(goodSet, v + 2), { list: list(good, L.and) }) : "";
-    var badLine = bad.length ? fill(pick(r >= 4 ? L.badMild : L.bad, v), { list: list(bad, L.and) }) : "";
+    var goodLine = good.length ? fill(pick(goodSet, vGood), { list: list(good, L.and) }) : "";
+    var badLine = bad.length ? fill(pick(r >= 4 ? L.badMild : L.bad, vBad), { list: list(bad, L.and) }) : "";
 
     // Lead with what matters most for the rating.
     if (r <= 2) { if (badLine) parts.push(badLine); if (goodLine) parts.push(goodLine); }
@@ -126,7 +129,7 @@
     // A business can set its own closing lines (e.g. a law firm shouldn't say "will be back").
     var own = o.closers && o.closers[o.lang === "hinglish" ? "hinglish" : "en"];
     var group = r >= 4 ? "high" : r === 3 ? "mid" : "low";
-    parts.push(pick(own && own[group] && own[group].length ? own[group] : L.close[r], v + 3));
+    parts.push(pick(own && own[group] && own[group].length ? own[group] : L.close[r], vClose));
 
     return parts.join(" ").replace(/\s+/g, " ").trim();
   }
