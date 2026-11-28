@@ -1,0 +1,95 @@
+{
+  "slug": "lexauraa",
+  "name": "Lexauraa Law Firm",
+  "tagline": "Adv. Vijay Badrinath Kadam · Jalna",
+  "logo": "logos/lexauraa.svg",
+  "showName": false,
+  "theme": "noir",
+  "reviewUrl": "",
+  "googlePlaceId": "ChIJLcAUzi1X2jsRDponPGalMz0",
+  "_reviewLinkNote": "Place ID from the Google Maps share link https://maps.app.goo.gl/DADYyr4GuBYm9E2h6 (listing id 0x3bda572dce14c02d:0x3d33a5663c279a0e).",
+  "poweredBy": {
+    "label": "",
+    "url": ""
+  },
+  "contact": {
+    "phone": "+918010889305",
+    "whatsapp": "918010889305",
+    "email": "vijaykadam1207@gmail.com",
+    "website": "https://www.lexauraa.in/mr/",
+    "instagram": "https://www.instagram.com/lexauraa_law_firm/",
+    "facebook": "",
+    "mapsUrl": "https://maps.app.goo.gl/DADYyr4GuBYm9E2h6",
+    "address": "Ambad Road, opposite Jangade Petrol Pump, Mahada Colony, Kharat Nagar, Jalna, Maharashtra 431213"
+  },
+  "map": {
+    "query": "Lexauraa Law Firm, Ambad Road, Kharat Nagar, Jalna 431213",
+    "zoom": 16
+  },
+  "categories": [],
+  "general": {
+    "good": [
+      "Clear explanations",
+      "Patient and respectful approach",
+      "Guidance in Marathi",
+      "Transparent fees",
+      "Timely replies",
+      "Easy to reach on phone",
+      "Convenient video consultation",
+      "Easy-to-find office"
+    ],
+    "bad": [
+      "Long waiting time",
+      "Hard to reach on phone",
+      "Unclear fees"
+    ]
+  },
+  "sections": [
+    {
+      "eyebrow": "About",
+      "title": "Adv. Vijay Badrinath Kadam",
+      "paragraphs": [
+        "Adv. Vijay Badrinath Kadam practises in the courts at Jalna and heads Lexauraa Law Firm.",
+        "Consultations in Marathi, Hindi and English, at the office or on a video call. Office hours: Monday to Sunday, 10:30 am to 5:30 pm.",
+        "The information on this page is general and is not legal advice."
+      ]
+    },
+    {
+      "eyebrow": "Your review",
+      "title": "Help others find the right help",
+      "paragraphs": [
+        "If you have consulted us, a short honest review on Google helps others in Jalna. Please do not include confidential details about your case in your review."
+      ]
+    }
+  ],
+  "closers": {
+    "en": {
+      "high": [
+        "Would recommend them.",
+        "Recommended for legal help in Jalna."
+      ],
+      "mid": [
+        "Overall it was okay."
+      ],
+      "low": [
+        "Hope they improve this."
+      ]
+    },
+    "hinglish": {
+      "high": [
+        "Zaroor recommend karenge.",
+        "Jalna mein legal help ke liye recommend karenge."
+      ],
+      "mid": [
+        "Overall theek tha."
+      ],
+      "low": [
+        "Umeed hai isme sudhaar hoga."
+      ]
+    }
+  },
+  "notePlaceholder": {
+    "en": "Anything about the service? Please don't share case details.",
+    "hinglish": "Service ke baare mein kuch? Case ki details share na karein."
+  }
+}
